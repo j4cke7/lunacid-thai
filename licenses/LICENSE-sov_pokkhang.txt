@@ -1,0 +1,33 @@
+SOV_PokKhang (ปกแข็ง) by uvSOV — Worawut Thanawatanawanich, f0nt.com
+
+Font: https://www.f0nt.com/release/sov-pokkhang/
+The designer's full name is from that page's contact line ("ช่องทางติดต่อ : Worawut Thanawatanawanich").
+
+# Terms (Thai, as the designer published them)
+
+Transcribed from the designer's terms image that the user supplied (terms-from-user.webp in this folder). The headings are
+in the designer's decorative lettering; the body text is in a plain face. The English summary below and the attribution
+above were added in this project; they are not the designer's words.
+
+## ข้อตกลง ฟอนต์ปกแข็ง
+
+### อนุญาต
+
+ใช้ฟอนต์ได้ทั้งส่วนตัว และทำการค้า เชิงพาณิชย์ จะดัดแปลงรูปร่างบ้างก็ได้ แต่อย่าเอาฟอนต์ไปขายนะ..บาปกรรม
+
+### ค่าใช้จ่าย
+
+ถ้าพอมีสตางค์ รบกวนบริจาคให้กับคนอื่นต่อ เช่นมูลนิธิหมาแมว โรงพยาบาลการแพทย์ แม่ค้าหน้าปากซอย ป้าข้างบ้าน หรือที่ไหนก็ได้ตามชอบใจ บริจาคเท่าไรก็ได้ ถ้ายังไม่มีตังค์ เอาไปใช้ก่อนได้เลย หากวันไหนมีรายได้มีกำไรค่อยแบ่งปันให้คนอื่นต่อ ไม่ต้องเป็นเงินหรอก เป็นผลงานที่เราทำก็ได้ครับ
+
+สร้างสังคมแบ่งปันกัน
+
+# English summary
+
+- Personal and commercial use of the font is allowed.
+- Some modification of the letter shapes is allowed.
+- Selling the font itself is not allowed.
+- Donations are welcome but optional: if you can, give to others (an animal shelter, a hospital, a street vendor, a
+  neighbour, anyone); if you cannot yet, use the font now and share later, as money or as your own work.
+
+The font's f0nt.com page also says commercial use is free ("ใช้งานเชิงพาณิชย์ได้ฟรี"). These are the designer's own
+terms, not an open-source font licence.
