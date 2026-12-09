@@ -5,21 +5,21 @@
 <p align="center">ม็อดแปลไทยจากแฟนเกม เพิ่มภาษาไทยเป็นภาษาใหม่ ภาษาเดิมยังเลือกได้<br>
 <sub>Fan-made Thai translation mod for Lunacid on Steam (Windows). It adds Thai as a new in-game language.</sub></p>
 
-<h2 align="center"><a href="https://github.com/j4cke7/lunacid-thai/releases/download/v1.0.0-build24780950/Lunacid-Thai-build24780950-v1.0.0.zip">⬇️ ดาวน์โหลดม็อด (.zip, 1.6 MiB)</a></h2>
+<h2 align="center"><a href="https://github.com/j4cke7/lunacid-thai/releases/download/v1.0.1-build24780950/Lunacid-Thai-build24780950-v1.0.1.zip">⬇️ ดาวน์โหลดม็อด (.zip, 1.6 MiB)</a></h2>
 
 <p align="center">
-<b>รุ่น 1.0.0</b> · อัปเดต 6 ธ.ค. 2569 · ใช้กับ Steam (Windows) build 24780950<br>
+<b>รุ่น 1.0.1</b> · อัปเดต 9 ธ.ค. 2569 · ใช้กับ Steam (Windows) build 24780950<br>
 <sub>ใช้ลิงก์นี้เท่านั้น ปุ่ม Code สีเขียวของ GitHub ไม่ใช่ไฟล์ม็อด</sub>
 </p>
 
 <p align="center">
-<a href="#ติดตั้ง">วิธีติดตั้ง</a> · <a href="https://github.com/j4cke7/lunacid-thai/releases/tag/v1.0.0-build24780950">มีอะไรใหม่</a> · <a href="https://store.steampowered.com/app/1745510/Lunacid/">หน้าเกมบน Steam</a> · <a href="https://github.com/j4cke7/lunacid-thai/issues">แจ้งปัญหา</a> · <a href="https://github.com/j4cke7">ม็อดเกมอื่น</a>
+<a href="#ติดตั้ง">วิธีติดตั้ง</a> · <a href="https://github.com/j4cke7/lunacid-thai/releases/tag/v1.0.1-build24780950">มีอะไรใหม่</a> · <a href="https://store.steampowered.com/app/1745510/Lunacid/">หน้าเกมบน Steam</a> · <a href="https://github.com/j4cke7/lunacid-thai/issues">แจ้งปัญหา</a> · <a href="https://github.com/j4cke7">ม็อดเกมอื่น</a>
 </p>
 
 ## ติดตั้ง
 
 1. ปิดเกม แล้วแตกไฟล์ ZIP ทั้งหมดไว้ที่ไหนก็ได้ อย่าเปิด `Install.cmd` จากในไฟล์ ZIP โดยตรง
-2. ดับเบิลคลิก `Install.cmd` แล้วรอจนขึ้นว่าเสร็จ ถ้าตัวติดตั้งหาเกมไม่เจอ จะเปิดหน้าต่างให้เลือกโฟลเดอร์เกม
+2. ดับเบิลคลิก `Install.cmd` แล้วรอจนขึ้นว่าเสร็จ ถ้าตัวติดตั้งหาเกมไม่เจอ จะเปิดหน้าต่างให้เลือกโฟลเดอร์เกม มีรุ่นเก่า (1.0.0) ติดตั้งอยู่ก็ติดตั้งทับได้เลย ไม่ต้องถอนก่อน
 3. เปิดเกม ที่เมนูหลักเลือก **ธงไทย** หรือไปที่ **Options** แล้วเลือกภาษา **Thai**
 
 ## ถอนม็อด
@@ -41,7 +41,7 @@
 <summary><b>ตรวจไฟล์และสัญญาอนุญาต</b></summary>
 
 - ตัวติดตั้งเป็นสคริปต์ PowerShell ที่อ่านได้: [Patch.ps1](source/Patch.ps1)
-- SHA-256 ของ ZIP: `d50fe82988c8e06f050622c3d219c292734837a1ebbf22553b80506e2d6e9be0`
+- SHA-256 ของ ZIP: `732aa8c4d4aa30ab5ac6ad2f529e79fd0894feffcacc23c87ae8fd757d1b92f8`
 - [สัญญาอนุญาตฟอนต์](licenses/): Taviraj และ Sarabun ใช้ SIL OFL 1.1, ปกแข็ง (SOV_PokKhang) ของ uvSOV ใช้ตามเงื่อนไขของผู้ออกแบบ อบเป็นฟอนต์ภาพให้วรรณยุกต์ไม่ทับสระ
 
 </details>
